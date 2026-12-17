@@ -39,13 +39,12 @@
 
 ## Guide
 
-* If you want to learn how to use the commands, see the [command guide](https://github.com/wrrulos/MCPTool/blob/main/tutorial/commands.md).
+* If you want to learn how to use the commands, see the [command guide](https://github.com/BrunooP28/MCPTool/blob/main/docs/es/commands.MD).
 
 ## 📸 Screenshots
 
 <img src="https://i.imgur.com/bfnthLy.png">
 <img src="https://i.imgur.com/m44uxCP.png">
-<img src="https://i.imgur.com/RHllolP.png">
 
 ## 🎞 Video 
 # https://youtu.be/1ISz29mxxO4
