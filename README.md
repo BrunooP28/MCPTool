@@ -20,15 +20,7 @@
 * Scanning of nodes of a hosting
 * Checker
 * Listening command
-* Create a local bungee
-* MITM Attack (poisoning)
-* Initiate a brute force attack to access the console. (via RCON)
-* Initiate a brute force attack to access the user's account. (via /login)
-* Connect to a server using a bot.
-* Connect to the RCON of a server and execute commands
-* Kick, kickall and block
-* Bots are compatible with Proxies
-
+  
 ## 💻 Supported operating systems:
 
 * ✅ Windows (8, 8.1, 10 and 11)
