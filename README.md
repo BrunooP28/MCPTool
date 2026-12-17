@@ -32,8 +32,7 @@
 
 ## 🔧 Installation 
 
-* Follow the steps in the [installation guide](https://github.com/wrrulos/MCPTool/blob/main/tutorial/how_to_install.md).
-
+* Follow the steps in the [installation guide](https://github.com/BrunooP28/MCPTool/blob/main/docs/es/instalation.MD).
 ## 🕹 Usage
 
 * python3 main.py
